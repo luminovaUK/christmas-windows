@@ -33,10 +33,24 @@ window.CHRISTMAS_WISHES = [
     "id": "snowbee-flies",
     "brand": "SNOWBEE",
     "title": "West Country River Flies",
-    "detail": "19 traditional river flies · £29.91",
+    "detail": "19 flies · 3 separate packs · £29.91 regular total (before delivery)",
     "setting": "SOMERSET · RIVER FROME",
     "url": "https://www.troutcatchers.co.uk/snowbee-nymphs-lures-dry-fly-selections-c102x2678858",
-    "story": "A traditional Christmas fly-fishing window inspired by the River Frome near Freshford. River Dries SF200, Mayflies SF201 and River Nymphs SF202."
+    "story": "A traditional Christmas fly-fishing window inspired by the River Frome near Freshford. River Dries SF200, Mayflies SF201 and River Nymphs SF202.",
+    "links": [
+      {
+        "label": "SF200 · River Dries (7)",
+        "url": "https://www.troutcatchers.co.uk/snowbee-river-dry-barbed-fly-selection-sf200-c2x17207187"
+      },
+      {
+        "label": "SF201 · Mayflies (6)",
+        "url": "https://www.troutcatchers.co.uk/snowbee-mayfly-barbed-fly-selection-sf201-c2x17207188"
+      },
+      {
+        "label": "SF202 · River Nymphs (6)",
+        "url": "https://www.troutcatchers.co.uk/snowbee-river-nymph-barbed-fly-selection-sf202-c2x17207189"
+      }
+    ]
   },
   {
     "id": "snowbee",
