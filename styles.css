@@ -142,3 +142,6 @@ body:has(.home:not(.hidden)) .site{height:100dvh;min-height:0}
 .home:not(.hidden) .facade .landing-actions{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(7,18,15,.95));border-top:0;padding:28px 12px 16px;}
 .home:not(.hidden) .facade .landing-enter{background:rgba(18,48,37,.95);}
 }
+
+/* v0.7.1: separate purchase links for multi-pack wishes */
+.gift-group{min-width:0;flex-shrink:0;max-width:100%}.gift-group>p{color:#dfbd84;letter-spacing:.1em;font-size:10px;margin:0 0 6px}.gift-links{display:flex;flex-wrap:wrap;gap:6px}.gift-links .gift{font-size:11px;letter-spacing:.02em;padding:10px 12px;text-align:center}.gift-group .gift:focus-visible{outline:2px solid #efd0a1;outline-offset:2px}@media(max-width:900px){.panel-info:has(.gift-group){flex-wrap:wrap}.gift-group{flex-shrink:1}}@media(max-width:560px){.gift-links .gift{width:auto;flex:1 1 100%;min-height:44px}.gift-group{width:100%}}
